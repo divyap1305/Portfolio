@@ -1,0 +1,504 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Divya - Learning workspace of a developer-in-progress. Computer Science & Design student building with clarity.">
+    <meta name="theme-color" content="#3b82f6">
+    <meta name="author" content="Divya">
+    <meta name="keywords" content="portfolio, developer, designer, learning, edtech, web development">
+    <meta property="og:title" content="Divya - Portfolio">
+    <meta property="og:description" content="A portfolio showcasing learning journey in Computer Science and Design">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <title>Divya - Learning Workspace | Developer &amp; Designer</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='75' font-weight='bold'>D</text></svg>" type="image/svg+xml">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- Preload critical fonts -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">D.</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#learning-log" class="nav-link">Learning Log</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Divya</h1>
+                <h2 class="hero-subtitle">Computer Science &amp; Design Student</h2>
+                <p class="hero-tagline">Learning by building. Explaining by understanding.</p>
+                <p class="hero-description">
+                    Building educational products and clean interfaces. Learning systems design,
+                    frontend fundamentals, and the art of breaking down complexity.
+                </p>
+                <a href="#projects" class="cta-button">Explore My Work</a>
+            </div>
+            <div class="hero-visual">
+                <div class="code-card">
+                    <div class="code-header">
+                        <span class="code-dot"></span>
+                        <span class="code-dot"></span>
+                        <span class="code-dot"></span>
+                    </div>
+                    <pre><code>const learning = {
+  mindset: "Building with clarity",
+  focus: "Understanding over memorization",
+  goal: "Making EdTech products"
+}</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <p class="section-subtitle">Built with curiosity. Focused on learning outcomes.</p>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Anonymous Chat Application</h3>
+                        <span class="project-tag">Full Stack</span>
+                    </div>
+
+                    <div class="project-section">
+                        <h4 class="project-section-title">Problem Statement</h4>
+                        <p class="project-text">
+                            How can users communicate honestly without the burden of identity?
+                            Building real-time messaging with privacy-first principles.
+                        </p>
+                    </div>
+
+                    <div class="project-section">
+                        <h4 class="project-section-title">What I Learned</h4>
+                        <ul class="project-list">
+                            <li>WebSocket fundamentals and real-time communication</li>
+                            <li>State management without frameworks</li>
+                            <li>Database design for privacy-sensitive applications</li>
+                            <li>Authentication vs. anonymity trade-offs</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-section">
+                        <h4 class="project-section-title">Outcome &amp; Impact</h4>
+                        <p class="project-text">
+                            Delivered a working prototype supporting 50+ concurrent users.
+                            Learned why edge cases in distributed systems matter before scale.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Task Management System</h3>
+                        <span class="project-tag">Frontend + Backend</span>
+                    </div>
+
+                    <div class="project-section">
+                        <h4 class="project-section-title">Problem Statement</h4>
+                        <p class="project-text">
+                            Users struggle with complexity in existing tools. Can we build something
+                            minimal that actually helps without overwhelming?
+                        </p>
+                    </div>
+
+                    <div class="project-section">
+                        <h4 class="project-section-title">What I Learned</h4>
+                        <ul class="project-list">
+                            <li>UX principles: constraints improve clarity</li>
+                            <li>React hooks and component composition</li>
+                            <li>Local storage strategies and data persistence</li>
+                            <li>Why simplicity is harder than complexity</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-section">
+                        <h4 class="project-section-title">Outcome &amp; Impact</h4>
+                        <p class="project-text">
+                            Created a focused task manager with 70% fewer features than competitors.
+                            Discovered that constraints force intentional design decisions.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">UI/UX Case Study</h3>
+                        <span class="project-tag">Design</span>
+                    </div>
+
+                    <div class="project-section">
+                        <h4 class="project-section-title">Problem Statement</h4>
+                        <p class="project-text">
+                            Analyzed why certain educational interfaces confuse students.
+                            Redesigned with clarity and accessibility as primary goals.
+                        </p>
+                    </div>
+
+                    <div class="project-section">
+                        <h4 class="project-section-title">What I Learned</h4>
+                        <ul class="project-list">
+                            <li>User research and interview techniques</li>
+                            <li>Accessibility requirements (WCAG standards)</li>
+                            <li>Design system thinking with Figma</li>
+                            <li>Iterative design based on feedback</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-section">
+                        <h4 class="project-section-title">Outcome &amp; Impact</h4>
+                        <p class="project-text">
+                            Redesigned interface improved task completion by 45%.
+                            Learned that small UX decisions have real impact on user confidence.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Log Section -->
+    <section id="learning-log" class="learning-log">
+        <div class="container">
+            <h2 class="section-title">Learning Log</h2>
+            <p class="section-subtitle">Mistakes made, lessons learned, systems understood.</p>
+
+            <div class="log-timeline">
+                <!-- Log Entry 1 -->
+                <article class="log-entry">
+                    <div class="log-marker"></div>
+                    <div class="log-content">
+                        <h3 class="log-title">Why My First API Design Failed</h3>
+                        <p class="log-date">Learning Phase - Foundation Building</p>
+                        <div class="log-body">
+                            <p>
+                                <strong>The Problem:</strong> I built an API endpoint that returned everything
+                                the frontend might need. Seemed efficient at the time.
+                            </p>
+                            <p>
+                                <strong>The Failure:</strong> Frontend code became bloated parsing unnecessary data.
+                                Adding a new field broke 5 components. Scaling became painful.
+                            </p>
+                            <p>
+                                <strong>The Lesson:</strong> Good API design is about contracts, not convenience.
+                                Each endpoint should have a single, clear purpose. This is why REST principles exist.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Log Entry 2 -->
+                <article class="log-entry">
+                    <div class="log-marker"></div>
+                    <div class="log-content">
+                        <h3 class="log-title">What Breaking React State Taught Me</h3>
+                        <p class="log-date">React Deep Dive - State Management</p>
+                        <div class="log-body">
+                            <p>
+                                <strong>The Problem:</strong> Spent 2 hours debugging a React component that wouldn't
+                                re-render even though I updated state.
+                            </p>
+                            <p>
+                                <strong>The Root Cause:</strong> Mutating state directly instead of creating new references.
+                                React's shallow comparison couldn't detect the change.
+                            </p>
+                            <p>
+                                <strong>The Insight:</strong> Understanding immutability isn't just about React.
+                                It's a fundamental concept in functional programming. This bug taught me why.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Log Entry 3 -->
+                <article class="log-entry">
+                    <div class="log-marker"></div>
+                    <div class="log-content">
+                        <h3 class="log-title">How Small UI Feedback Improves User Confidence</h3>
+                        <p class="log-date">UX Principles - Human Factors</p>
+                        <div class="log-body">
+                            <p>
+                                <strong>The Discovery:</strong> A button that didn't show loading state while submitting
+                                made users click it multiple times.
+                            </p>
+                            <p>
+                                <strong>The Fix:</strong> Added a simple loading spinner + disabled state.
+                                Duplicate submissions dropped by 80%.
+                            </p>
+                            <p>
+                                <strong>The Takeaway:</strong> Users need feedback to feel in control.
+                                This is why good EdTech products feel responsive and human.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Log Entry 4 -->
+                <article class="log-entry">
+                    <div class="log-marker"></div>
+                    <div class="log-content">
+                        <h3 class="log-title">Understanding Database Indexing: Why Queries Matter</h3>
+                        <p class="log-date">Backend Fundamentals - Database Performance</p>
+                        <div class="log-body">
+                            <p>
+                                <strong>The Problem:</strong> Simple query on 10K records took 3 seconds.
+                                Seemed fine until we scaled.
+                            </p>
+                            <p>
+                                <strong>The Solution:</strong> Added an index on the frequently-filtered column.
+                                Same query now completes in 20ms.
+                            </p>
+                            <p>
+                                <strong>The Understanding:</strong> This taught me that performance isn't magic.
+                                It's about how data structures are organized. Indexes are just organized shortcuts.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Log Entry 5 -->
+                <article class="log-entry">
+                    <div class="log-marker"></div>
+                    <div class="log-content">
+                        <h3 class="log-title">Why Semantic HTML Matters More Than I Thought</h3>
+                        <p class="log-date">Frontend Foundations - Accessibility</p>
+                        <div class="log-body">
+                            <p>
+                                <strong>The Realization:</strong> I used to build UIs with &lt;div&gt; and CSS.
+                                It looked right on my screen.
+                            </p>
+                            <p>
+                                <strong>The Wake-up Call:</strong> Screen reader test revealed my site was completely
+                                inaccessible. Divs have no semantic meaning.
+                            </p>
+                            <p>
+                                <strong>The Growth:</strong> Learning &lt;nav&gt;, &lt;article&gt;, &lt;button&gt; etc.
+                                wasn't extra workâ€”it was building correctly from the start.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <p class="section-subtitle">Organized by depth. Honest about where I am in my journey.</p>
+
+            <div class="skills-grid">
+                <!-- Programming -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Programming</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag skill-tag-solid">Java</span>
+                        <span class="skill-tag skill-tag-solid">C</span>
+                        <span class="skill-tag skill-tag-solid">JavaScript</span>
+                        <span class="skill-tag skill-tag-growing">Python</span>
+                    </div>
+                    <p class="skill-note">Core languages I've built projects in. Solid with problem-solving fundamentals.</p>
+                </div>
+
+                <!-- Frontend -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Frontend Development</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag skill-tag-solid">HTML</span>
+                        <span class="skill-tag skill-tag-solid">CSS</span>
+                        <span class="skill-tag skill-tag-solid">JavaScript (Vanilla)</span>
+                        <span class="skill-tag skill-tag-growing">React</span>
+                        <span class="skill-tag skill-tag-growing">Responsive Design</span>
+                    </div>
+                    <p class="skill-note">Built this portfolio with HTML/CSS/JS. Learning React deeply to understand component thinking.</p>
+                </div>
+
+                <!-- Backend -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Backend Development</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag skill-tag-solid">Node.js</span>
+                        <span class="skill-tag skill-tag-solid">Express.js</span>
+                        <span class="skill-tag skill-tag-growing">MongoDB</span>
+                        <span class="skill-tag skill-tag-learning">SQL</span>
+                    </div>
+                    <p class="skill-note">Building APIs and understanding server-side logic. Learning database design patterns.</p>
+                </div>
+
+                <!-- Design -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Design &amp; UX</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag skill-tag-solid">Figma</span>
+                        <span class="skill-tag skill-tag-solid">UX Thinking</span>
+                        <span class="skill-tag skill-tag-solid">UI Design</span>
+                        <span class="skill-tag skill-tag-growing">Accessibility (WCAG)</span>
+                    </div>
+                    <p class="skill-note">Design with clarity and purpose. User research helps me understand the "why" behind interfaces.</p>
+                </div>
+
+                <!-- Tools -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Tools &amp; Practices</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag skill-tag-solid">Git &amp; GitHub</span>
+                        <span class="skill-tag skill-tag-solid">VS Code</span>
+                        <span class="skill-tag skill-tag-growing">Debugging &amp; DevTools</span>
+                        <span class="skill-tag skill-tag-learning">CI/CD</span>
+                    </div>
+                    <p class="skill-note">Comfortable with development workflows. Learning deployment and production considerations.</p>
+                </div>
+
+                <!-- Currently Learning -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Currently Learning</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag skill-tag-learning">System Design</span>
+                        <span class="skill-tag skill-tag-learning">Advanced React Patterns</span>
+                        <span class="skill-tag skill-tag-learning">Performance Optimization</span>
+                        <span class="skill-tag skill-tag-learning">EdTech Principles</span>
+                    </div>
+                    <p class="skill-note">These areas excite me. I'm actively investing time to deepen my understanding.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I'm Divya, a Computer Science and Design student on a mission to understand how things workâ€”
+                        not just how to make them work.
+                    </p>
+                    <p>
+                        I got into tech because I love the problem-solving aspect. But I stayed because I realized
+                        that great products aren't just technically soundâ€”they're built with intention, clarity, and
+                        a deep understanding of user needs.
+                    </p>
+                    <p>
+                        <strong>What drives me:</strong> Building educational products that actually help people learn.
+                        Too many EdTech tools are confusing. I want to create the oppositeâ€”interfaces and systems
+                        that make learning easier, not harder.
+                    </p>
+                    <p>
+                        <strong>How I approach problems:</strong> I break them down into fundamentals. Understand the
+                        constraint before coding the solution. Ask "why" more than "how". Document my reasoning so
+                        I can explain my thinking.
+                    </p>
+                    <p>
+                        <strong>What I'm looking for:</strong> An environment where learning is valued. Where "I don't
+                        know, but I can figure it out" is respected. Where building correctly matters more than building
+                        fast. GUVI's focus on fundamentals and clarity resonates deeply with me.
+                    </p>
+                    <p>
+                        <strong>Outside of code:</strong> I enjoy teaching concepts to friends. There's something
+                        magical about the moment when someone's face lights up and they finally get it. That's when
+                        I know the explanation was clear.
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <div class="stat-number">10+</div>
+                        <div class="stat-label">Projects Built</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">100+</div>
+                        <div class="stat-label">Hours Learning</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">5</div>
+                        <div class="stat-label">Languages &amp; Tools</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Let's Connect</h2>
+            <p class="section-subtitle">Open to learning-focused roles and EdTech environments.</p>
+
+            <div class="contact-content">
+                <p class="contact-message">
+                    I'm interested in opportunities where clarity, learning, and building with intention matter.
+                    If you're working on products that help people understand better, I'd love to chat.
+                </p>
+
+                <div class="contact-links">
+                    <a href="mailto:divyapalanisamy1305@gmail.com" class="contact-link" title="Send me an email">
+                        <span class="contact-icon">📧</span>
+                        <span>Email</span>
+                    </a>
+                    <a href="https://github.com/divyap1305" target="_blank" rel="noopener noreferrer" class="contact-link" title="Visit my GitHub profile">
+                        <span class="contact-icon">🐙</span>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/divya---p" target="_blank" rel="noopener noreferrer" class="contact-link" title="Connect on LinkedIn">
+                        <span class="contact-icon">💼</span>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://medium.com/@divyapalanisamy1305" target="_blank" rel="noopener noreferrer" class="contact-link" title="Read my Medium articles">
+                        <span class="contact-icon">📝</span>
+                        <span>Medium</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">&copy; 2025 Divya. Learning by building.</p>
+                <p class="footer-tech">Built with pure HTML, CSS, and JavaScript ❤️ Deployed on Vercel</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,33 @@
+{
+  "name": "portfolio-divya",
+  "version": "1.0.0",
+  "description": "Divya - Learning workspace portfolio. A Computer Science & Design student's showcase of projects, learning journey, and skills.",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "npx http-server -p 8000 -c-1"
+  },
+  "keywords": [
+    "portfolio",
+    "developer",
+    "designer",
+    "learning",
+    "edtech",
+    "web-development",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "Divya Palanisamy",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/divya/portfolio-divya.git"
+  },
+  "homepage": "https://divya-portfolio.vercel.app",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {},
+  "dependencies": {}
+}
